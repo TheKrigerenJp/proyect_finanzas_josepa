@@ -1,0 +1,9 @@
+{
+  "name": "finanzas-cr-saas",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
